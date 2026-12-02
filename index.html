@@ -41,9 +41,10 @@
   --ink: #000;
   --paper: #fff;
   --rubric: #9e1030; /* cochineal carmine */
-  --measure: 35rem;
-  --margin: 11rem;
-  --gutter: 2.5rem;
+  --measure: 42rem;
+  --margin: 12rem;
+  --gutter: 3rem;
+  --plate: 58rem;
 }
 
 * { box-sizing: border-box; }
@@ -58,7 +59,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: "Alegreya", Georgia, serif;
-  font-size: 1.1875rem;
+  font-size: 1.25rem;
   line-height: 1.55;
   font-variant-numeric: oldstyle-nums proportional-nums;
   font-kerning: normal;
@@ -66,15 +67,16 @@ body {
 }
 
 .page {
-  max-width: calc(var(--margin) + var(--gutter) + var(--measure));
+  /* Symmetric page: rubric margin, text, and an equal empty margin. */
+  max-width: calc(2 * var(--margin) + 2 * var(--gutter) + var(--measure) + 3rem);
   margin: 0 auto;
   padding: 5rem 1.5rem 4rem;
 }
 
-/* Each block is a row: a rubric in the margin, text in the column. */
+/* Each block is a row: a rubric in the margin, text in the centered column. */
 .row {
   display: grid;
-  grid-template-columns: var(--margin) minmax(0, var(--measure));
+  grid-template-columns: var(--margin) minmax(0, var(--measure)) var(--margin);
   column-gap: var(--gutter);
 }
 
@@ -161,7 +163,7 @@ h1 {
 }
 
 .lede {
-  font-size: 1.3125rem;
+  font-size: 1.375rem;
   line-height: 1.5;
   font-style: italic;
 }
@@ -213,21 +215,14 @@ h3 {
 
 .note { margin-top: 1.25rem; }
 
-.portrait {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin: 0 0 2rem;
-  background: #000;
-}
-
-/* The one illustration spans margin and column. */
+/* Pictures: centered on the page, wider than the text, all the same width. */
 figure.plate { margin: 4.5rem 0 0; }
 
 .plate img {
   grid-column: 1 / -1;
+  justify-self: center;
   display: block;
-  width: 100%;
+  width: min(100%, var(--plate));
   height: auto;
   background: #000;
 }
@@ -280,6 +275,13 @@ footer .text p { margin: 0; }
 
 footer .slash { color: var(--rubric); }
 
+/* Middle widths: drop the empty right margin. */
+@media (max-width: 80rem) {
+  :root { --margin: 10rem; --gutter: 2.5rem; }
+  .page { max-width: calc(var(--margin) + var(--gutter) + var(--measure) + 3rem); }
+  .row { grid-template-columns: var(--margin) minmax(0, var(--measure)); }
+}
+
 /* Narrow screens: rubrics move above the text. */
 @media (max-width: 52rem) {
   body { font-size: 1.125rem; }
@@ -328,10 +330,13 @@ I work with writers, directors, producers, game developers, production designers
 </div>
 </header>
 
+<figure class="row plate">
+<img src="dhc-portrait.jpg" width="1120" height="896" alt="Pixel-art portrait of David H. Colmenares in the style of a point-and-click adventure game, seated at a desk with an open codex, an old computer, and Mesoamerican sculptures, above a menu of game verbs.">
+</figure>
+
 <section class="row" id="about" aria-labelledby="about-h">
 <h2 class="rubric" id="about-h">About</h2>
 <div class="text">
-<img class="portrait" src="dhc-portrait.jpg" width="1120" height="896" alt="Pixel-art portrait of David H. Colmenares in the style of a point-and-click adventure game, seated at a desk with an open codex, an old computer, and Mesoamerican sculptures, above a menu of game verbs.">
 <p>I am a Mexican and American scholar, writer, and interdisciplinary researcher, and Assistant Professor of Comparative Literature at the University of California, Irvine, with affiliated appointments in History and Latin American and Iberian Cultures.</p>
 <p>Based in Southern California and Mexico, my professional and intellectual life spans both countries, with particularly close ties to Mexico City, Puebla, and my native Oaxaca, whose rich and diverse artistic and cultural traditions have profoundly shaped my work.</p>
 <p>Much of my research begins with an enigmatic image, an obscure historical document, a forgotten manuscript, or an intriguing discrepancy in the historical record.
