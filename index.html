@@ -202,6 +202,23 @@ ul.items li::before {
   transform: rotate(45deg);
 }
 
+/* Services: items run on as one paragraph, separated by diamonds. */
+ul.run-in {
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+}
+
+ul.run-in li { display: inline; }
+
+ul.run-in li:not(:last-child)::after {
+  content: "\00a0\00a0\25C6";
+  font-size: 0.6em;
+  vertical-align: 0.15em;
+  color: var(--rubric);
+  margin-right: 0.35em;
+}
+
 h3 {
   margin: 2.25rem 0 0.6rem;
   font-family: "Alegreya", Georgia, serif;
@@ -397,66 +414,66 @@ Its itinerary encompassed archaeological sites, colonial architecture, museums, 
 <div class="text">
 
 <h3>Film, Television &amp; Documentary</h3>
-<ul class="items">
-<li>Historical and cultural research for scripted and documentary productions.</li>
-<li>Conceptual and narrative development.</li>
-<li>Script consulting and review.</li>
-<li>Historical plausibility and cultural representation.</li>
-<li>Research for literary adaptations and historical narratives.</li>
-<li>Research workshops with writers, directors, and producers.</li>
+<ul class="run-in">
+<li>Historical and cultural research for scripted and documentary productions</li>
+<li>Conceptual and narrative development</li>
+<li>Script consulting and review</li>
+<li>Historical plausibility and cultural representation</li>
+<li>Research for literary adaptations and historical narratives</li>
+<li>Research workshops with writers, directors, and producers</li>
 </ul>
 
 <h3>Video Games &amp; Worldbuilding</h3>
-<ul class="items">
-<li>Historical and cultural research for narrative and game development.</li>
-<li>Development of fictional worlds informed by historical cultures, mythologies, and religious traditions.</li>
-<li>Research into ancient cities, architecture, settlements, and cultural landscapes.</li>
-<li>Visual research into historical artifacts, clothing, symbols, writing systems, and ritual objects.</li>
-<li>Mythological and cultural research for horror, fantasy, and historical games.</li>
-<li>Narrative consulting and the development of historically informed game lore.</li>
-<li>Cultural and historical review of characters, environments, narratives, and visual assets.</li>
+<ul class="run-in">
+<li>Historical and cultural research for narrative and game development</li>
+<li>Development of fictional worlds informed by historical cultures, mythologies, and religious traditions</li>
+<li>Research into ancient cities, architecture, settlements, and cultural landscapes</li>
+<li>Visual research into historical artifacts, clothing, symbols, writing systems, and ritual objects</li>
+<li>Mythological and cultural research for horror, fantasy, and historical games</li>
+<li>Narrative consulting and the development of historically informed game lore</li>
+<li>Cultural and historical review of characters, environments, narratives, and visual assets</li>
 </ul>
 
 <h3>Visual Research &amp; Production Design</h3>
-<ul class="items">
-<li>Historical and iconographic research for art direction, production design, concept art, and environment design.</li>
-<li>Annotated visual dossiers and reference materials.</li>
-<li>Interpretation of artworks, objects, manuscripts, maps, and symbols.</li>
-<li>Research into architecture, historical environments, artistic traditions, and cultural landscapes.</li>
+<ul class="run-in">
+<li>Historical and iconographic research for art direction, production design, concept art, and environment design</li>
+<li>Annotated visual dossiers and reference materials</li>
+<li>Interpretation of artworks, objects, manuscripts, maps, and symbols</li>
+<li>Research into architecture, historical environments, artistic traditions, and cultural landscapes</li>
 </ul>
 
 <h3>Archival &amp; Historical Research</h3>
-<ul class="items">
-<li>Original research in historical archives and rare-book collections.</li>
-<li>Research and interpretation of multilingual primary sources.</li>
-<li>Reconstruction of the histories of objects, images, and manuscripts.</li>
-<li>Commissioned research reports and annotated source collections.</li>
-<li>Historical fact-checking and specialist review.</li>
+<ul class="run-in">
+<li>Original research in historical archives and rare-book collections</li>
+<li>Research and interpretation of multilingual primary sources</li>
+<li>Reconstruction of the histories of objects, images, and manuscripts</li>
+<li>Commissioned research reports and annotated source collections</li>
+<li>Historical fact-checking and specialist review</li>
 </ul>
 
 <h3>Advertising &amp; Publishing</h3>
-<ul class="items">
-<li>Conceptual research and creative development.</li>
-<li>Audiovisual scriptwriting and script review.</li>
-<li>Historical and cultural research for editorial projects.</li>
-<li>Literary and art-historical translation.</li>
-<li>Bilingual editorial and narrative consulting.</li>
+<ul class="run-in">
+<li>Conceptual research and creative development</li>
+<li>Audiovisual scriptwriting and script review</li>
+<li>Historical and cultural research for editorial projects</li>
+<li>Literary and art-historical translation</li>
+<li>Bilingual editorial and narrative consulting</li>
 </ul>
 
 <h3>Museums &amp; Cultural Institutions</h3>
-<ul class="items">
-<li>Exhibition and curatorial research.</li>
-<li>Interpretation of historical objects and artistic traditions.</li>
-<li>Development of exhibition texts and educational materials.</li>
-<li>Cultural programming and interdisciplinary collaboration.</li>
+<ul class="run-in">
+<li>Exhibition and curatorial research</li>
+<li>Interpretation of historical objects and artistic traditions</li>
+<li>Development of exhibition texts and educational materials</li>
+<li>Cultural programming and interdisciplinary collaboration</li>
 </ul>
 
 <h3>Cultural Research &amp; International Collaborations</h3>
-<ul class="items">
-<li>Cultural field research and specialized research itineraries.</li>
-<li>Identification of artists, scholars, designers, cultural practitioners, and institutional partners.</li>
-<li>Research into Mexican artistic communities, cultural traditions, and historical environments.</li>
-<li>Development of artistic and institutional collaborations in Mexico.</li>
+<ul class="run-in">
+<li>Cultural field research and specialized research itineraries</li>
+<li>Identification of artists, scholars, designers, cultural practitioners, and institutional partners</li>
+<li>Research into Mexican artistic communities, cultural traditions, and historical environments</li>
+<li>Development of artistic and institutional collaborations in Mexico</li>
 </ul>
 
 </div>
